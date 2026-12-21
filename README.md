@@ -1,8 +1,7 @@
-# dpvm-qgis
+# DeepPVMapper QGIS plugin
 
 QGIS plugin to load the polygons of the [DeepPVMapper](https://deeppvmapper.fr) PV registry
-(release 2027.01, ODbL-1.0) for a chosen area, with filters. **Read-only.**
-Editing and feedback to the registry are not part of this version.
+(release 2027.01, ODbL-1.0) for a chosen area, with filters.
 
 ## Layout
 - `dpvm_qgis/` the plugin (QGIS ≥ 3.28)
