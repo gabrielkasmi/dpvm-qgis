@@ -23,4 +23,4 @@ Editing and feedback to the registry are not part of this version.
 2. Open the panel, choose an area, **Load installations** (server URL and public key are built in).
 
 ## Licence
-Plugin code: GPL-2.0-or-later (see `LICENSE`). Data served by DeepPVMapper: ODbL-1.0.
+Plugin code: MIT (see `LICENSE`). Data served by DeepPVMapper: ODbL-1.0.
