@@ -3,7 +3,7 @@ from qgis.PyQt.QtCore import QSettings
 PREFIX = "dpvm_qgis/"
 DEFAULTS = {
     "supabase_url": "https://zelhliylrlktnasircwp.supabase.co",  # public
-    "anon_key": "sb_publishable_rKz4rtTA3hpRxPgN3C3yAg_bbT5iTBi",  # public publishable key (already shipped in the site JS)
+    "anon_key": "sb_publishable_rKz4rtTA3hpRxPgN3C3yAg_bbT5iTBi",  # pragma: allowlist secret  (public publishable key, also shipped in deeppvmapper.fr JS; read-only access via RLS)
 }
 RELEASE = "2027.01"
 PAGE_SIZE = 5000      # objects per API call
